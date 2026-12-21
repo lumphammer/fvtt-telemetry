@@ -13,20 +13,20 @@
     "check": "pnpm run typecheck && pnpm run test && pnpm run lint:check && pnpm run format:check && pnpm run build"
   },
   "devDependencies": {
-    "oxlint": "^1.97.0",
-    "prettier": "^3.10.2",
-    "typescript": "7.0.2"
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
+    "typescript": "7.1.2"
   },
   "license": "MIT",
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.15.0",
+      "version": "26.15.1",
       "onFail": "download"
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.29.0",
+      "version": "12.30.1",
       "onFail": "download"
     }
   }
